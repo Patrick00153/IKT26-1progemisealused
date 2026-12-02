@@ -9,7 +9,7 @@
 // 1. masiivi tegemine
 string[] animalName = { "koer", "kass", "jänes", "sipelgasiil", "lendorav" };
 
-string pikim = animalName[0];
+string longest = animalName[0];
 int longername = animalName[0].Length;
 
 // 2. programm peab aru saama sõna pikkusest
@@ -23,12 +23,12 @@ for (int i = 0; i < animalName.Length; i++)
 
     if (lenght > longername)
     {
-        pikim = animalName[i];
+        longest = animalName[i];
         longername = lenght;
     }
 }
 
-Console.WriteLine("Kõige pikem loomanimi on: " + pikim);
+Console.WriteLine("Kõige pikem loomanimi on: " + longest);
 
 // 4. meetod, mis tagastab pikkuse (ei trüki!)
 int LooPikkus(string nimi)
