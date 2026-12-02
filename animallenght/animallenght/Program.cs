@@ -33,5 +33,5 @@ Console.WriteLine("Kõige pikem loomanimi on: " + pikim);
 // 4. meetod, mis tagastab pikkuse (ei trüki!)
 int LooPikkus(string nimi)
 {
-    return nimi.Length;
+    return animalName.Length;
 }
